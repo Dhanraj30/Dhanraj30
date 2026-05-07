@@ -1,7 +1,7 @@
 
 # Hi there 👋,  
 
-### 🚀 Full-Stack & SaaS Developer | Blockchain Developer  
+### 🚀 Full-Stack & AI SaaS Developer  
 
 ### 🔭 Currently building **AI-driven SaaS applications** and **scalable full-stack solutions**  
 ---
@@ -33,8 +33,10 @@
 ## 🌟 Featured Projects
 
 ### **🚀 SaaS & Full-Stack**  
-- **AI Gallery SaaS** – Automatic resizing and formatting for all major social media platforms .
-- **iNote-ai** - Ai note taking assistant powerd by Gemini ai and Hugginface with Supabase .
+- [**AI Gallery SaaS**](https://github.com/Dhanraj30/ai-saas-gallery) – Automatic resizing and formatting for all major social media AI platforms .
+- [**iNote-ai**](https://github.com/Dhanraj30/iNote-ai) - Ai note taking assistant powerd by Gemini ai and Hugginface with Supabase .
+- [**Inbox AI**](https://github.com/Dhanraj30/Inbox-AI) -  AI Agent assistant for email and calendar management. Inbox AI uses Claude AI to analyze incoming emails, draft replies, extract action items, and create calendar events all running on autopilot.
+- [**Data-Weaver**](https://github.com/Dhanraj30/data-weaver) - An interactive graph-based data modeling and query system for SAP Order-to-Cash (O2C) business processes. Users can visually explore interconnected business entities and query the dataset using natural language, powered by an LLM that dynamically generates SQL. 
 
 ---
 ### **🛠 Blockchain & DeFi** 
