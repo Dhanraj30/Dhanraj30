@@ -10,7 +10,7 @@
 
 ### **Languages:**
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?logo=typescript&logoColor=white)  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)  ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust&logoColor=white)  ![Solidity](https://img.shields.io/badge/-Solidity-363636?logo=solidity&logoColor=white)  ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)  
+![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?logo=typescript&logoColor=white)  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)  ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)  
 
 
 ### **Frameworks & Tools:**  
@@ -36,7 +36,9 @@
 - [**AI Gallery SaaS**](https://github.com/Dhanraj30/ai-saas-gallery) – Automatic resizing and formatting for all major social media AI platforms .
 - [**iNote-ai**](https://github.com/Dhanraj30/iNote-ai) - Ai note taking assistant powerd by Gemini ai and Hugginface with Supabase .
 - [**Inbox AI**](https://github.com/Dhanraj30/Inbox-AI) -  AI Agent assistant for email and calendar management. Inbox AI uses Claude AI to analyze incoming emails, draft replies, extract action items, and create calendar events all running on autopilot.
-- [**Data-Weaver**](https://github.com/Dhanraj30/data-weaver) - An interactive graph-based data modeling and query system for SAP Order-to-Cash (O2C) business processes. Users can visually explore interconnected business entities and query the dataset using natural language, powered by an LLM that dynamically generates SQL. 
+- [**Data-Weaver**](https://github.com/Dhanraj30/data-weaver) - An interactive graph-based data modeling and query system for SAP Order-to-Cash (O2C) business processes. Users can visually explore interconnected business entities and query the dataset using natural language, powered by an LLM that dynamically generates SQL.
+- [**Agentic-Web**](https://github.com/Dhanraj30/agentic-web) - Autonomous web-agent platform built from the ground up with FastAPI, LangGraph, MCP-style tools, Playwright, SQLite memory, and a React web interface.
+- [**TraceLens**](https://github.com/Dhanraj30/tracelens) - AI Investigator for Root Cause Analysis
 
 ---
 ### **🛠 Blockchain & DeFi** 
