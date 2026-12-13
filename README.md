@@ -32,7 +32,7 @@
 
 ## 🌟 Featured Projects
 
-### **🚀 SaaS & Full-Stack**  
+### **🚀 AI & Full-Stack**  
 - [**AI Gallery SaaS**](https://github.com/Dhanraj30/ai-saas-gallery) – Automatic resizing and formatting for all major social media AI platforms .
 - [**iNote-ai**](https://github.com/Dhanraj30/iNote-ai) - Ai note taking assistant powerd by Gemini ai and Hugginface with Supabase .
 - [**Inbox AI**](https://github.com/Dhanraj30/Inbox-AI) -  AI Agent assistant for email and calendar management. Inbox AI uses Claude AI to analyze incoming emails, draft replies, extract action items, and create calendar events all running on autopilot.
